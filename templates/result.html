@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Results</title>
+</head>
+<body>
+    <h2>Resume Feedback</h2>
+    <ul>
+        {% for item in feedback %}
+            <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+
+    <h2>Career Suggestions</h2>
+    <ul>
+        {% for career in careers %}
+            <li>{{ career }}</li>
+        {% endfor %}
+    </ul>
+
+    <a href="/">Back</a>
+</body>
+</html>
